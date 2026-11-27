@@ -5,7 +5,7 @@
 **Student number:** 0515230007
 
 **Live app:** https://ev-occupancy-predictor.streamlit.app/
-**GitHub repository:** https://github.com/miraydestan/pds-streamlit-0515230007.git
+**GitHub repository:** https://github.com/miraydestan/pds-streamlit-0515230007
 
 ---
 

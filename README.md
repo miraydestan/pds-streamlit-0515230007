@@ -4,7 +4,7 @@
 **Name:** Miray Destan Yiğit
 **Student number:** 0515230007
 
-**Live app:** https://YOUR-APP-NAME.streamlit.app  <!-- TODO: replace with your deployed link -->
+**Live app:** https://ev-occupancy-predictor.streamlit.app/
 **GitHub repository:** https://github.com/miraydestan/pds-streamlit-0515230007.git
 
 ---
@@ -102,7 +102,7 @@ README.md
 
 ```bash
 # 1. clone the repository
-git clone https://github.com/YOUR-USERNAME/pds-streamlit-0515230007.git
+git clone https://github.com/miraydestan/pds-streamlit-0515230007.git
 cd pds-streamlit-0515230007
 
 # 2. install the packages (Python 3.11 or newer)
@@ -114,8 +114,6 @@ python prepare_data.py
 # 4. start the app
 python -m streamlit run app.py
 ```
-
-The app opens at http://localhost:8502.
 
 ## 8. References
 

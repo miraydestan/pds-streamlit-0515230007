@@ -1,0 +1,9 @@
+rf_model.joblib
+*.joblib
+__pycache__/
+*.pyc
+.venv/
+venv/
+.spyproject/
+.env
+.streamlit/secrets.toml
